@@ -1,0 +1,18 @@
+# Backups
+father-company-website-backup*/
+father-company-website - Copia de Segurança/
+backup/
+backups/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# Temporários
+*.tmp
+*.temp
+*.log
